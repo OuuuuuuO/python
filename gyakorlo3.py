@@ -1,3 +1,5 @@
+print("Yipeeeeeeeeeeeeeeeeeee!")
+
 """import random
 
 endpont = 0
